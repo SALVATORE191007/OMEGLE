@@ -1,0 +1,22 @@
+plugins {
+    id 'application'
+}
+
+group = 'com.omegle'
+version = '1.0.0'
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    testImplementation 'org.junit.jupiter:junit-jupiter:5.10.2'
+}
+
+test {
+    useJUnitPlatform()
+}
+
+application {
+    mainClass = 'com.omegle.minecraftlike.Main'
+}
